@@ -37,3 +37,19 @@ with Scala 3 and the Typelevel ecosystem.
 - Backend application design
 
 ---
+### Contributions
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/jarungii/jarungii/output/snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/jarungii/jarungii/output/snake.svg"
+  />
+  <img
+    alt="Contribution snake animation"
+    src="https://raw.githubusercontent.com/jarungii/jarungii/output/snake.svg"
+  />
+</picture>
