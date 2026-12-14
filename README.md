@@ -29,14 +29,6 @@ with Scala 3 and the Typelevel ecosystem.
 
 `Functional Programming` `REST API` `PostgreSQL` `JWT` `RBAC`
 
-### Currently exploring
-
-- Functional software architecture
-- Type-safe domain modeling
-- Effect systems and concurrency
-- Backend application design
-
----
 ### Contributions
 
 <picture>
