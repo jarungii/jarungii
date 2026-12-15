@@ -28,20 +28,3 @@ A RESTful backend for a manga reading platform built
 with Scala 3 and the Typelevel ecosystem.
 
 `Functional Programming` `REST API` `PostgreSQL` `JWT` `RBAC`
-
-### Contributions
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/jarungii/jarungii/output/snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/jarungii/jarungii/output/snake.svg"
-  />
-  <img
-    alt="Contribution snake animation"
-    src="https://raw.githubusercontent.com/jarungii/jarungii/output/snake.svg"
-  />
-</picture>
